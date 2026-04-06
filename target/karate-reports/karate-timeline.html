@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"tests\/DateTest[1:8]","start":1775481824595,"end":1775481824835,"title":"tests\/DateTest[1:8] 20:23:44.595-20:23:44.835 Thang 2 nam nhuan (Gia tri bien)"},{"id":2,"group":1,"content":"tests\/DateTest[2:12]","start":1775481824854,"end":1775481824858,"title":"tests\/DateTest[2:12] 20:23:44.854-20:23:44.858 Thang 2 nam thuong"},{"id":3,"group":1,"content":"tests\/DateTest[3.1:25]","start":1775481824879,"end":1775481824887,"title":"tests\/DateTest[3.1:25] 20:23:44.879-20:23:44.887 Kiem tra su hop le cua ngay thang nam"},{"id":4,"group":1,"content":"tests\/DateTest[3.2:26]","start":1775481824900,"end":1775481824903,"title":"tests\/DateTest[3.2:26] 20:23:44.900-20:23:44.903 Kiem tra su hop le cua ngay thang nam"},{"id":5,"group":1,"content":"tests\/DateTest[3.3:28]","start":1775481824915,"end":1775481824918,"title":"tests\/DateTest[3.3:28] 20:23:44.915-20:23:44.918 Kiem tra su hop le cua ngay thang nam"},{"id":6,"group":1,"content":"tests\/DateTest[3.4:29]","start":1775481824929,"end":1775481824931,"title":"tests\/DateTest[3.4:29] 20:23:44.929-20:23:44.931 Kiem tra su hop le cua ngay thang nam"},{"id":7,"group":1,"content":"tests\/DateTest[3.5:30]","start":1775481824941,"end":1775481824944,"title":"tests\/DateTest[3.5:30] 20:23:44.941-20:23:44.944 Kiem tra su hop le cua ngay thang nam"},{"id":8,"group":1,"content":"tests\/DateTest[3.6:31]","start":1775481824957,"end":1775481824961,"title":"tests\/DateTest[3.6:31] 20:23:44.957-20:23:44.961 Kiem tra su hop le cua ngay thang nam"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>
